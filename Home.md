@@ -18,6 +18,6 @@
 * **Polynomial.Qt** : The Qt Widgets frontend. Very similar to the WPF UI. Except, by first commit (15.04.2020) some things haven't been fixed yet and the code will be made more nice.
 
 ## Sources
-* Polynomial.Wpf / MainWindow.xaml.cs / FillDictionary() method : Essentially the code is from the WalkVisualTree(...) method in T. C. Huber: _WPF - Das umfassende Handbuch_ (Rheinwerk, 2016), p. 232
+* Polynomial.Wpf / MainWindow.xaml.cs / FillDictionary() method : Essentially the code is from the WalkVisualTree(...) method in T. C. Huber: _WPF - Das umfassende Handbuch_ (Rheinwerk, 2016), pp. 231 and 232.
 * Polynomial.Wpf / NumericTextBox.cs : Essentially the code is from here: [https://entwickler.de/online/xaml-numeric-textbox-162980.html](https://entwickler.de/online/xaml-numeric-textbox-162980.html) The condition in e.Handled I have modified for my purposes.
 * Polynomial.Dll / Polynomial.cpp / .h : The most usable form for implementing Ferrari's method I found here: [https://it.wikipedia.org/wiki/Equazione_di_quarto_grado](https://it.wikipedia.org/wiki/Equazione_di_quarto_grado) , this approach has been used for the implementation. The method of Cardano is common stuff, it can be found in many text books and Wikipedia.
