@@ -12,11 +12,11 @@
 
 ## The Visual Studio Solution
 
-* Polynomial.Dll : The backend with all algebraic stuff and claculation methods.
-* Polynomial.Dll.Cli : The wrapping CLI/C++ interface for use in C#/.Net.
-* Polynomial.Wpf : The C#/.Net frontend. A small UI for input of the coefficients and small output window.
-* Polynomial.Qt : The Qt Widgets frontend. Very similar to the WPF UI. Except, by first commit (15.04.2020) some things haven't been fixed yet and the code will be made more nice.
+* **Polynomial.Dll** : The backend with all algebraic stuff and claculation methods.
+* **Polynomial.Dll.Cli** : The wrapping CLI/C++ interface for use in C#/.Net.
+* **Polynomial.Wpf** : The C#/.Net frontend. A small UI for input of the coefficients and small output window.
+* **Polynomial.Qt** : The Qt Widgets frontend. Very similar to the WPF UI. Except, by first commit (15.04.2020) some things haven't been fixed yet and the code will be made more nice.
 
 ## Sources
-* Polynomial.Wpf / NumericTextBox.cs : Essentially the code is from here: https://entwickler.de/online/xaml-numeric-textbox-162980.html
-* Polynomial.Dll / Polynomial.cpp / .h : The most usable form for implementing Ferrari's method I found here: https://it.wikipedia.org/wiki/Equazione_di_quarto_grado , this approach has been used for the implementation. The method of Cardano is common stuff, it can be found in many text books and Wikipedia.
+* Polynomial.Wpf / NumericTextBox.cs : Essentially the code is from here: [https://entwickler.de/online/xaml-numeric-textbox-162980.html](https://entwickler.de/online/xaml-numeric-textbox-162980.html) The condition in e.Handled I have modified for my purposes.
+* Polynomial.Dll / Polynomial.cpp / .h : The most usable form for implementing Ferrari's method I found here: [https://it.wikipedia.org/wiki/Equazione_di_quarto_grado](https://it.wikipedia.org/wiki/Equazione_di_quarto_grado) , this approach has been used for the implementation. The method of Cardano is common stuff, it can be found in many text books and Wikipedia.
